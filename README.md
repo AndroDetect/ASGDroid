@@ -79,3 +79,18 @@ ASGDroid/
 ### ASG Generation
 
 `python generate_absGraph.py --call_graph_dir ../../Raw/2022/call_graph/malware/graphs --taint_path_dir ../../Raw/2022/taint_path/malware/taint_path_txt/ --permission_dir ../../Raw/2022/permission/malware/permissions/ --output_dir ../../Features/2022/malware --label 1 --codebert_embeddings_path ../nodeRepresentation/codebert_api_embeddings.npz --timeout 60`
+
+## Citation
+
+If you find **ASGDroid** useful in your research, please consider citing our paper:
+
+```bibtex
+@article{yu2026towards,
+  title={Towards Robust Android Malware Detection under Concept Drift and Code Obfuscation},
+  author={Yu, Hailong and Wang, Tiantian and Shar, Lwin Khin and Liu, Jiakun and Lo, David},
+  journal={IEEE Transactions on Software Engineering},
+  year={2026},
+  publisher={IEEE},
+  doi={10.1109/TSE.2026.3725737}
+}
+```
